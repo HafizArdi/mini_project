@@ -79,7 +79,7 @@
       <div class="mt-4">{{ $medicines->links() }}</div>
 
       <div class="text-xs opacity-60 mt-3">
-        * Harga aktif dihitung berdasarkan tanggal hari ini (sementara). Nanti saat resep, harga ditentukan berdasarkan <b>waktu pemeriksaan (examined_at)</b>.
+        <b>* Harga dapat berubah sewaktu-waktu</b>.
       </div>
     </div>
   </div>
