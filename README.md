@@ -175,8 +175,12 @@ Akses:
 ---
 
 ## 👤 Akun Demo
-Seeder otomatis membuat akun admin:
-- Email: `admin@rs.test`
+Seeder otomatis membuat akun dokter:
+- Email: `doctor@rs.test`
+- Password: `password`
+
+Seeder otomatis membuat akun apoteker:
+- Email: `pharmacist@rs.test`
 - Password: `password`
 
 ---
